@@ -1,0 +1,263 @@
+{
+  "font": {
+    "family": {
+      "sans": {
+        "$type": "fontFamily",
+        "$value": [
+          "SF Pro"
+        ]
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": [
+          "SF Mono"
+        ]
+      }
+    }
+  },
+  "type": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 34,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "lineHeight": 1.2059,
+        "letterSpacing": {
+          "value": 0.4,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "largeTitle"
+        }
+      }
+    },
+    "heading-1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 28,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "lineHeight": 1.2143,
+        "letterSpacing": {
+          "value": 0.38,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "title1"
+        }
+      }
+    },
+    "heading-2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 22,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "lineHeight": 1.2727,
+        "letterSpacing": {
+          "value": -0.26,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "title2"
+        }
+      }
+    },
+    "heading-3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 20,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "letterSpacing": {
+          "value": -0.45,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "title3"
+        }
+      }
+    },
+    "title": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.2941,
+        "letterSpacing": {
+          "value": -0.43,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "headline"
+        }
+      }
+    },
+    "body-large": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.2941,
+        "letterSpacing": {
+          "value": -0.43,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "body"
+        }
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.2941,
+        "letterSpacing": {
+          "value": -0.43,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "body"
+        }
+      }
+    },
+    "body-small": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 15,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.3333,
+        "letterSpacing": {
+          "value": -0.23,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "subheadline"
+        }
+      }
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.3846,
+        "letterSpacing": {
+          "value": -0.08,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "footnote"
+        }
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.3333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "caption1"
+        }
+      }
+    },
+    "code": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.3125,
+        "letterSpacing": {
+          "value": -0.31,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "io.github.token-lens": {
+          "platformUnit": "pt",
+          "dynamicTypeStyle": "callout"
+        }
+      }
+    }
+  },
+  "$description": "Typography \u2014 ios. Same role names on every platform."
+}

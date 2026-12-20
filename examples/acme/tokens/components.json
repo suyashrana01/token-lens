@@ -1,0 +1,110 @@
+{
+  "button": {
+    "primary": {
+      "bg": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.action.primary}"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.action.primary-hover}"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.action.primary-pressed}"
+        }
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "{color.text.on-accent}"
+      }
+    },
+    "secondary": {
+      "bg": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.action.secondary}"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.action.secondary-hover}"
+        }
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "{color.text.primary}"
+      }
+    },
+    "destructive": {
+      "bg": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.action.destructive}"
+        }
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "{color.action.on-destructive}"
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.md}"
+    },
+    "height": {
+      "md": {
+        "$type": "dimension",
+        "$value": "{control.height.md}"
+      }
+    }
+  },
+  "input": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.bg.surface}"
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.border.default}"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.border.focus}"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.status.error}"
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.md}"
+    },
+    "height": {
+      "md": {
+        "$type": "dimension",
+        "$value": "{control.height.md}"
+      }
+    }
+  },
+  "card": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.bg.surface}"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border.subtle}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.lg}"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.600}"
+    }
+  }
+}

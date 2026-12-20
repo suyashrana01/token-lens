@@ -1,0 +1,417 @@
+{
+  "color": {
+    "bg": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{color.neutral.925}"
+      },
+      "surface-raised": {
+        "$type": "color",
+        "$value": "{color.neutral.900}"
+      },
+      "surface-sunken": {
+        "$type": "color",
+        "$value": "{color.neutral.975}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.neutral.50}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.850}"
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{color.black-alpha.60}",
+        "$description": "Scrim behind dialogs and sheets"
+      },
+      "loop": {
+        "$type": "color",
+        "$value": "{color.bg.loop}"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.neutral.25}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.neutral.300}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.neutral.400}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.600}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{color.brand.300}"
+      },
+      "link-hover": {
+        "$type": "color",
+        "$value": "{color.brand.200}"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      }
+    },
+    "icon": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.text.primary}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.neutral.400}"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.neutral.850}"
+      },
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.550}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.neutral.500}"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.brand.300}"
+      }
+    },
+    "action": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.brand.400}"
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{color.brand.300}"
+      },
+      "primary-pressed": {
+        "$type": "color",
+        "$value": "{color.brand.200}"
+      },
+      "primary-subtle": {
+        "$type": "color",
+        "$value": "{color.brand.900}"
+      },
+      "on-primary-subtle": {
+        "$type": "color",
+        "$value": "{color.brand.200}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.neutral.850}"
+      },
+      "secondary-hover": {
+        "$type": "color",
+        "$value": "{color.neutral.800}"
+      },
+      "destructive": {
+        "$type": "color",
+        "$value": "{color.red.400}"
+      },
+      "destructive-hover": {
+        "$type": "color",
+        "$value": "{color.red.300}"
+      },
+      "on-destructive": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      }
+    },
+    "brand": {
+      "accent": {
+        "$type": "color",
+        "$value": "{color.brand.500}"
+      }
+    },
+    "status": {
+      "success-subtle": {
+        "$type": "color",
+        "$value": "{color.green.900}"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{color.green.300}"
+      },
+      "success-solid": {
+        "$type": "color",
+        "$value": "{color.green.400}"
+      },
+      "on-success-solid": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      },
+      "warning-subtle": {
+        "$type": "color",
+        "$value": "{color.amber.900}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.amber.300}"
+      },
+      "warning-solid": {
+        "$type": "color",
+        "$value": "{color.amber.400}"
+      },
+      "on-warning-solid": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      },
+      "error-subtle": {
+        "$type": "color",
+        "$value": "{color.red.900}"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.700}"
+      },
+      "error-solid": {
+        "$type": "color",
+        "$value": "{color.red.400}"
+      },
+      "on-error-solid": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      },
+      "info-subtle": {
+        "$type": "color",
+        "$value": "{color.blue.900}"
+      },
+      "info": {
+        "$type": "color",
+        "$value": "{color.blue.300}"
+      },
+      "info-solid": {
+        "$type": "color",
+        "$value": "{color.blue.400}"
+      },
+      "on-info-solid": {
+        "$type": "color",
+        "$value": "{color.neutral.950}"
+      }
+    },
+    "dataviz": {
+      "categorical-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3176,
+            0.6627,
+            1.0
+          ],
+          "hex": "#51A9FF"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9765,
+            0.4706,
+            0.4235
+          ],
+          "hex": "#F9786C"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3176,
+            0.749,
+            0.4078
+          ],
+          "hex": "#51BF68"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9059,
+            0.549,
+            0.0314
+          ],
+          "hex": "#E78C08"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7373,
+            0.5333,
+            0.9569
+          ],
+          "hex": "#BC88F4"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.7373,
+            0.7373
+          ],
+          "hex": "#00BCBC"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9294,
+            0.4627,
+            0.702
+          ],
+          "hex": "#ED76B3"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      },
+      "categorical-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6706,
+            0.6745,
+            0.0
+          ],
+          "hex": "#ABAC00"
+        },
+        "$description": "Chart series; always pair with labels or patterns"
+      }
+    }
+  },
+  "shadow": {
+    "raised": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.3
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 3,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "overlay": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.4
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 12,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "modal": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.5
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 12,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 32,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "$description": "Semantic tokens \u2014 dark theme. Same names in every theme; only values change."
+}

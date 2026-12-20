@@ -1,0 +1,10 @@
+{
+  "name": "Acme Finance",
+  "brand": { "primary": "#E8590C" },
+  "on_accent": "auto",
+  "neutral_tint": true,
+  "accessibility": "AA",
+  "platforms": ["web", "ios", "android"],
+  "radius_style": "soft",
+  "density": "comfortable"
+}

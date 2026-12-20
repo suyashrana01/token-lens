@@ -1,0 +1,15 @@
+{
+  "name": "Acme",
+  "brand": { "primary": "#2563EB", "secondary": null },
+  "on_accent": "auto",
+  "neutral_tint": true,
+  "accessibility": "AA",
+  "platforms": ["web", "ios", "android"],
+  "fonts": {
+    "web": { "sans": "Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif", "mono": "JetBrains Mono, ui-monospace, monospace" },
+    "ios": { "sans": "SF Pro", "mono": "SF Mono" },
+    "android": { "sans": "Roboto", "mono": "Roboto Mono" }
+  },
+  "radius_style": "soft",
+  "density": "comfortable"
+}
